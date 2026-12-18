@@ -2,39 +2,32 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Saanika Siddeswara — Artificial Intelligence and Data Science undergraduate, software development and applied AI project portfolio.">
 <meta name="author" content="Saanika Siddeswara">
+<meta name="robots" content="index,follow">
 <title>Saanika Siddeswara | AI &amp; Data Science</title>
 <style>
 :root{--ink:#18213a;--muted:#526078;--violet:#5146d8;--teal:#087f8c}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 12% 8%,#8274ff55,transparent 38%),radial-gradient(ellipse at 88% 18%,#23c4be44,transparent 34%),linear-gradient(135deg,#eef0ff,#f5f7ff 48%,#e8fbf8);background-attachment:fixed}
 a{color:#4038b7;text-underline-offset:3px}
-main{width:min(980px,calc(100% - 30px));margin:42px auto;background:#ffffffed;border-radius:28px;padding:clamp(26px,6vw,66px);box-shadow:0 24px 70px #18203a26}
-h1{font-size:clamp(2.4rem,7vw,4.3rem);line-height:1.05;letter-spacing:-.055em;margin:0;color:#151c32}
-.role{font-size:1.25rem;font-weight:700;color:#393c87;margin:14px 0 10px}
-.lead{max-width:760px;color:#344158;font-size:1.06rem;margin:0}
-.contact{display:flex;gap:8px 18px;flex-wrap:wrap;margin-top:20px;color:var(--muted);font-size:.93rem}
+main{width:min(980px,calc(100% - 30px));margin:42px auto;padding:clamp(26px,6vw,66px);background:#ffffffed;border-radius:28px;box-shadow:0 24px 70px #18203a26;backdrop-filter:blur(14px)}
+h1{margin:0;color:#151c32;font-size:clamp(2.4rem,7vw,4.3rem);line-height:1.05;letter-spacing:-.055em}
+.role{margin:14px 0 10px;color:#393c87;font-size:1.25rem;font-weight:700}
+.lead{max-width:760px;margin:0;color:#344158;font-size:1.06rem}
+.contact{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;color:var(--muted);font-size:.93rem}
 nav{display:flex;flex-wrap:wrap;gap:10px 20px;margin:30px 0 36px;font-size:.92rem;font-weight:650}
-nav a{text-decoration:none;color:#39435d}
-section{margin-top:34px}
-h2{margin:0 0 14px;font-size:1.3rem;letter-spacing:-.02em;color:#222b48}
-h3{font-size:1.04rem;margin:0 0 4px;color:#202944}
-p{margin:6px 0 0}
-.item{margin:0 0 20px}
-.meta{color:var(--muted);font-size:.93rem}
-ul{padding-left:21px;margin:8px 0 0}
-li{margin:4px 0}
-.skills{display:grid;grid-template-columns:1fr 1fr;gap:16px 28px}
-.skill-group p{color:#344158}
-.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+nav a{color:#39435d;text-decoration:none}
+section{margin-top:34px}h2{margin:0 0 14px;color:#222b48;font-size:1.3rem;letter-spacing:-.02em}
+h3{margin:0 0 4px;color:#202944;font-size:1.04rem}p{margin:6px 0 0}.item{margin:0 0 20px}.meta{color:var(--muted);font-size:.93rem}
+ul{margin:8px 0 0;padding-left:21px}li{margin:4px 0}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:16px 28px}.skill-group p{color:#344158}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .button{display:inline-block;border:0;border-radius:999px;padding:10px 18px;background:linear-gradient(110deg,var(--violet),var(--teal));color:white;text-decoration:none;font:inherit;font-weight:650;cursor:pointer}
-.button.alt{background:#edf0ff;color:#34327f}
-.note{color:#657087;font-size:.88rem;margin-top:38px}
-@media(max-width:620px){main{margin:10px auto;padding:24px 20px;border-radius:18px}.skills{grid-template-columns:1fr}nav{gap:9px 14px}}
-@media print{@page{size:A4;margin:15mm}body{background:white}main{width:100%;margin:0;padding:0;box-shadow:none;border-radius:0;background:white}.buttons,nav{display:none}a{color:#111;text-decoration:none}section{break-inside:avoid;margin-top:20px}h1{font-size:30pt}}
+.button.alt{background:#edf0ff;color:#34327f}.note{margin-top:38px;color:#657087;font-size:.88rem}
+@media(max-width:620px){main{width:calc(100% - 18px);margin:10px auto;padding:24px 20px;border-radius:18px}.skills{grid-template-columns:1fr}nav{gap:9px 14px}}
+@media print{@page{size:A4;margin:15mm}body{background:white}main{width:100%;margin:0;padding:0;border-radius:0;box-shadow:none;background:white}nav,.actions{display:none}a{color:#111;text-decoration:none}section{break-inside:avoid;margin-top:20px}h1{font-size:30pt}}
 </style>
 </head>
 <body>
@@ -42,36 +35,26 @@ li{margin:4px 0}
 <header>
 <h1>Saanika Siddeswara</h1>
 <p class="role">B.E. Artificial Intelligence &amp; Data Science Student</p>
-<p class="lead">AI &amp; Data Science undergraduate focused on building practical, user-centred technology. Interested in software development and applied AI, with academic project experience spanning problem discovery, prototyping and full-stack application concepts.</p>
-<div class="contact">
-<span>Bengaluru, Karnataka, India</span>
-<a href="https://www.linkedin.com/in/saanikas" target="_blank" rel="noopener">LinkedIn</a>
-<a href="mailto:saanika.sid@gmail.com">saanika.sid@gmail.com</a>
-<a href="https://github.com/saanika-siddeswara" target="_blank" rel="noopener">GitHub</a>
-</div>
-<div class="buttons"><button class="button" onclick="window.print()">Download / Print resume</button><a class="button alt" href="https://www.linkedin.com/in/saanikas" target="_blank" rel="noopener">LinkedIn profile</a></div>
+<p class="lead">AI &amp; Data Science undergraduate focused on building practical, user-centred technology. Interested in software development and applied AI, with academic project experience spanning problem discovery, prototyping and application development.</p>
+<div class="contact" aria-label="Professional links"><span>Bengaluru, Karnataka, India</span><a href="https://www.linkedin.com/in/saanikas" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/saanika-siddeswara" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+<div class="actions"><button class="button" type="button" onclick="window.print()">Download / Print resume</button><a class="button alt" href="https://www.linkedin.com/in/saanikas" target="_blank" rel="noopener noreferrer">View LinkedIn profile</a></div>
 </header>
-<nav aria-label="Resume sections"><a href="#summary">Summary</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#activities">Activities</a></nav>
-<section id="summary"><h2>Professional Summary</h2><p>Undergraduate engineering student pursuing Artificial Intelligence and Data Science, with foundational programming experience and hands-on academic project work. Interested in software engineering and applied AI. Brings a structured approach to problem-solving, user needs analysis, collaborative project development and technical communication.</p></section>
-<section id="education"><h2>Education</h2>
-<div class="item"><h3>Bachelor of Engineering — Artificial Intelligence and Data Science</h3><p class="meta">BGS College of Engineering and Technology, Bengaluru | 2025–Present</p><p>Visvesvaraya Technological University (VTU), 2025 scheme.</p></div>
-<div class="item"><h3>Pre-University Course — PCMC</h3><p class="meta">Aurobindo Composite PU College | 2023–2025</p></div>
-</section>
+<nav aria-label="Resume sections"><a href="#summary">Summary</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#activities">Activities</a></nav>
+<section id="summary"><h2>Professional Summary</h2><p>Artificial Intelligence and Data Science undergraduate with hands-on academic project exposure in Java application development and React-based web applications. Building foundations in programming, cloud and applied AI. Interested in software engineering and practical technology solutions, with a structured approach to problem-solving, requirements analysis, prototyping and technical communication.</p></section>
+<section id="education"><h2>Education</h2><div class="item"><h3>Bachelor of Engineering — Artificial Intelligence and Data Science</h3><p class="meta">BGS College of Engineering and Technology, Bengaluru | 2025–Present</p><p>Visvesvaraya Technological University (VTU), 2025 scheme.</p><p>Semester 1 GPA: 8.4/10 | Semester 2 GPA: 7.7/10</p></div></section>
 <section id="skills"><h2>Technical Skills</h2><div class="skills">
-<div class="skill-group"><h3>Programming</h3><p>C, Python, Java (academic coursework; proficiency to be confirmed)</p></div>
-<div class="skill-group"><h3>Web and Application Development</h3><p>React, Vite, Tailwind CSS, Node.js, HTML, CSS (project exposure)</p></div>
-<div class="skill-group"><h3>Data and Cloud</h3><p>Azure fundamentals, Log Analytics, Kusto Query Language (KQL), Terraform/Bicep (learning and project exposure)</p></div>
-<div class="skill-group"><h3>Product and Problem Solving</h3><p>Design thinking, requirements analysis, prototyping, presentation and teamwork</p></div>
+<div class="skill-group"><h3>Programming Languages</h3><p>C, Java, Python</p></div>
+<div class="skill-group"><h3>Web Development</h3><p>HTML, CSS, React, Vite, Tailwind CSS, Node.js</p></div>
+<div class="skill-group"><h3>Cloud and Infrastructure Exposure</h3><p>Microsoft Azure, Log Analytics, Kusto Query Language (KQL), Terraform, Bicep</p></div>
+<div class="skill-group"><h3>Engineering Practices</h3><p>Design thinking, requirements analysis, prototyping, debugging, teamwork and technical presentations</p></div>
 </div></section>
 <section id="projects"><h2>Selected Projects</h2>
-<div class="item"><h3>ParkGuard — Parking Violation Management Dashboard</h3><p>Full-stack dashboard concept designed to help officers manage parking violation reports and vehicle owners track penalties.</p><ul><li>Planned role-based officer and owner workflows, violation reporting, duplicate-report validation and repeat-offender tracking.</li><li>Developed with a React/Vite frontend, Tailwind CSS and a Node.js server; explored GPS-assisted reporting and payment integration.</li></ul></div>
-<div class="item"><h3>Book Bridge — Student Book-Sharing Platform</h3><p>Innovation and design-thinking project for a student-to-student book-sharing service.</p><ul><li>Explored an online platform supported by an offline token-based borrowing process.</li><li>Focused on making it easier for students to discover, share and access used learning resources.</li></ul></div>
-<div class="item"><h3>FarmLink 360 — AI-Powered Smart Farming Ecosystem</h3><p>Hackathon concept exploring an integrated digital ecosystem to connect agricultural workflows with AI-enabled support.</p></div>
-<div class="item"><h3>SightWeaver — Assistive Smart Glasses Concept</h3><p>Open-innovation concept for supporting visually impaired users through camera-based scene understanding, text recognition, multilingual support and audio guidance.</p></div>
-<div class="item"><h3>Blood Bank Management Website — Java Mini Project</h3><p>Academic application concept for donor services, blood search, inventory and blood request workflows, supported by Java service and data-access layers.</p></div>
+<div class="item"><h3>ParkGuard — Parking Violation Management Dashboard</h3><p>React-based full-stack project for managing parking-violation reports and supporting officer and vehicle-owner workflows.</p><ul><li>Designed role-based officer and owner experiences for reporting, reviewing and tracking violations.</li><li>Explored duplicate-report validation, repeat-offender tracking, GPS-assisted reporting and penalty-payment workflows.</li><li>Technology exposure: React, Vite, Tailwind CSS and a Node.js server.</li></ul></div>
+<div class="item"><h3>Blood Bank Management Website — Java Mini Project</h3><p>Java application project organised around donor services, blood search, inventory and blood-request workflows.</p><ul><li>Worked with service and data-access object (DAO) layers to separate application operations from data handling.</li><li>Project modules include donor, donation, inventory, user and blood-request data handling.</li></ul></div>
+<div class="item"><h3>Book Bridge — Student Book-Sharing Platform</h3><p>Innovation and design-thinking project exploring a student-to-student book-sharing platform.</p><ul><li>Developed an online platform concept supported by an offline token-based borrowing process.</li><li>Focused on improving access to shared learning resources within a student community.</li></ul></div>
+<div class="item"><h3>FarmLink 360 — AI-Powered Smart Farming Ecosystem</h3><p>Hackathon solution concept for an integrated digital ecosystem to support agricultural workflows through AI-enabled services.</p></div>
+<div class="item"><h3>SightWeaver — Assistive Smart Glasses Concept</h3><p>Open-innovation concept exploring camera-based scene understanding, text recognition, multilingual support and audio guidance for visually impaired users.</p></div>
 </section>
-<section id="certifications"><h2>Certifications and Courses</h2><p>Add only certificates completed and verifiable through the credential or issuing platform. No certificate titles have been confirmed for this published draft.</p></section>
-<section id="activities"><h2>Activities and Achievements</h2><ul><li>Participated in academic innovation, design-thinking and hackathon project activities.</li><li>Explored student-led solutions across accessibility, education, agriculture and civic technology.</li></ul></section>
-<p class="note">This resume uses conventional headings and readable text for applicant-tracking-system parsing. Verify every technology, course, project role and date before using it for applications. Add measurable outcomes and verified certificates as they become available.</p>
-</main>
-</body></html>
+<section id="activities"><h2>Innovation and Collaboration</h2><ul><li>Worked on academic innovation and design-thinking assignments addressing education, accessibility, agriculture and civic technology challenges.</li><li>Developed and presented project concepts with an emphasis on user needs, practical workflows and clear communication.</li></ul></section>
+<p class="note">This page uses conventional resume headings and readable, selectable text for applicant-tracking-system compatibility. Add verified contact details, certificate credentials, dates, repository links and measurable outcomes before submitting it for applications.</p>
+</main></body></html>
